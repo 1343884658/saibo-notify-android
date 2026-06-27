@@ -1,0 +1,19 @@
+# 编辑器
+.idea/
+*.iml
+.gradle/
+local.properties
+.DS_Store
+
+# 构建产物
+build/
+app/build/
+captures/
+out/
+
+# Gradle wrapper jar 由 Actions 生成
+gradle/wrapper/gradle-wrapper.jar
+
+# 签名
+*.jks
+*.keystore
